@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HandoffDeck Lab</title>
+    <meta
+      name="description"
+      content="HandoffDeck Lab helps freelancers, agencies, and consultants package final delivery, asset handoff, and post-project wrap-up with cleaner client-facing language."
+    />
+    <meta name="theme-color" content="#f2f1ff" />
+    <meta property="og:title" content="HandoffDeck Lab" />
+    <meta
+      property="og:description"
+      content="Generate final delivery emails, asset handoff notes, and maintenance options without sounding sloppy."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500;700;800&family=Spectral:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="mist mist-a"></div>
+    <div class="mist mist-b"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#top">
+        <span class="brand-mark">HD</span>
+        <span class="brand-copy">
+          <strong>HandoffDeck Lab</strong>
+          <small>Final Delivery Tool</small>
+        </span>
+      </a>
+
+      <nav class="topnav">
+        <a href="#presets">Presets</a>
+        <a href="#builder">Builder</a>
+        <a href="#wallet">Crypto</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Small tool service 13</p>
+          <h1>Wrap the project like a professional asset transfer, not a loose goodbye.</h1>
+          <p class="lead">
+            HandoffDeck Lab turns completed work into a cleaner final delivery email,
+            asset handoff note, training summary, and post-project maintenance option for
+            freelancers, agencies, and consultants.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-button" href="#builder">Open The Builder</a>
+            <button class="secondary-button" id="sampleButton" type="button">Load Sample Handoff</button>
+          </div>
+
+          <ul class="metric-grid">
+            <li>
+              <strong>Deliver</strong>
+              <span>send final assets cleanly</span>
+            </li>
+            <li>
+              <strong>Explain</strong>
+              <span>show what goes where</span>
+            </li>
+            <li>
+              <strong>Extend</strong>
+              <span>offer support after launch</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel">
+          <p class="panel-label">What This Tool Does</p>
+          <h2>Most projects do not feel premium at the end because the work was weak. They feel weak because the handoff was rushed, vague, and impossible to reuse.</h2>
+          <div class="panel-grid">
+            <article>
+              <h3>Package</h3>
+              <p>Choose the delivery shape before sending another messy final email with loose links.</p>
+            </article>
+            <article>
+              <h3>Clarify</h3>
+              <p>Explain what assets are included, how they should be used, and what the client owns next.</p>
+            </article>
+            <article>
+              <h3>Protect</h3>
+              <p>Separate final delivery from future support so the handoff does not reopen the scope by accident.</p>
+            </article>
+            <article>
+              <h3>Monetize</h3>
+              <p>Use the free tool to sell handoff templates, training kits, and maintenance plan scripts.</p>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section class="preset-strip" id="presets">
+        <div class="section-head">
+          <p class="eyebrow">Handoff Presets</p>
+          <h2>Start from the delivery scenario instead of improvising the end of the project when everyone is already moving on.</h2>
+        </div>
+        <div class="preset-grid" id="presetGrid"></div>
+      </section>
+
+      <section class="builder" id="builder">
+        <div class="builder-shell">
+          <form class="controls" id="handoffForm">
+            <div class="section-head compact">
+              <p class="eyebrow">Handoff Builder</p>
+              <h2>Write the closeout message that makes the work feel organized, usable, and commercially complete.</h2>
+            </div>
+
+            <label class="field">
+              <span>Handoff preset</span>
+              <select id="preset"></select>
+            </label>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Client type</span>
+                <select id="clientType">
+                  <option value="founder">Founder</option>
+                  <option value="marketing">Marketing team</option>
+                  <option value="agency">Agency partner</option>
+                  <option value="operator">Operator</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Project type</span>
+                <select id="projectType">
+                  <option value="brand">Brand or design work</option>
+                  <option value="web">Website or landing page</option>
+                  <option value="content">Content or messaging work</option>
+                  <option value="growth">Growth or marketing sprint</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Handoff format</span>
+                <select id="handoffMode">
+                  <option value="email">Email with links</option>
+                  <option value="doc">Document handoff</option>
+                  <option value="call">Live walkthrough</option>
+                  <option value="loom">Loom or video handoff</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Tone</span>
+                <select id="tone">
+                  <option value="calm">Calm and polished</option>
+                  <option value="warm">Warm and appreciative</option>
+                  <option value="firm">Firm and boundary-safe</option>
+                  <option value="direct">Direct and operational</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Boundary firmness</span>
+              <input id="firmness" type="range" min="1" max="5" value="3" />
+              <small><strong id="firmnessValue">Balanced</strong> structure in the handoff language.</small>
+            </label>
+
+            <fieldset class="field checklist">
+              <legend>What to emphasize</legend>
+              <label><input type="checkbox" value="assets" /> what assets are included</label>
+              <label><input type="checkbox" value="usage" /> how to use or access them</label>
+              <label><input type="checkbox" value="support" /> what support ends or continues</label>
+              <label><input type="checkbox" value="nextstep" /> what the next operating step is</label>
+              <label><input type="checkbox" value="maintenance" /> optional maintenance path</label>
+            </fieldset>
+
+            <label class="field">
+              <span>Context note</span>
+              <textarea
+                id="context"
+                rows="4"
+                placeholder="Optional: add the asset package, launch status, or support boundary you want the final handoff to make explicit."
+              ></textarea>
+            </label>
+          </form>
+
+          <section class="output">
+            <div class="section-head compact">
+              <p class="eyebrow">Output</p>
+              <h2>One final delivery email, one short handoff note, one asset summary, one maintenance close.</h2>
+            </div>
+
+            <div class="message-grid">
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Delivery Email</p>
+                    <h3 id="emailTitle">Final handoff</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="emailText" type="button">Copy</button>
+                </div>
+                <pre id="emailText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Short Note</p>
+                    <h3 id="noteTitle">Chat version</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="noteText" type="button">Copy</button>
+                </div>
+                <pre id="noteText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Asset Summary</p>
+                    <h3 id="assetsTitle">What they receive</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="assetsText" type="button">Copy</button>
+                </div>
+                <pre id="assetsText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Walkthrough</p>
+                    <h3>How to explain it live</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="walkthroughText" type="button">Copy</button>
+                </div>
+                <pre id="walkthroughText"></pre>
+              </article>
+
+              <article class="message-card">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Maintenance Close</p>
+                    <h3>Support or next step</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="maintenanceText" type="button">Copy</button>
+                </div>
+                <pre id="maintenanceText"></pre>
+              </article>
+
+              <article class="message-card accent">
+                <div class="message-head">
+                  <div>
+                    <p class="card-label">Crypto Checkout</p>
+                    <h3>Premium handoff support</h3>
+                  </div>
+                  <button class="ghost-pill copy-button" data-target="paymentText" type="button">Copy</button>
+                </div>
+                <pre id="paymentText"></pre>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="ideas">
+        <div class="section-head">
+          <p class="eyebrow">How To Sell Around It</p>
+          <h2>Use the free tool as the hook, then sell the final-mile systems behind a more premium delivery experience.</h2>
+        </div>
+        <div class="idea-grid">
+          <article>
+            <h3>Handoff Template Pack</h3>
+            <p>Build reusable delivery emails, asset maps, and closeout notes for your niche.</p>
+          </article>
+          <article>
+            <h3>Training And Walkthrough Kit</h3>
+            <p>Package mini-guides, Loom scripts, and client-facing training prompts around the final deliverable.</p>
+          </article>
+          <article>
+            <h3>Maintenance Offer System</h3>
+            <p>Turn final delivery into a clearer post-project support or optimization path without reopening scope by accident.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wallet-strip" id="wallet">
+        <div>
+          <p class="eyebrow">Wallet</p>
+          <h2>Accept global crypto settlement for handoff templates, training packs, or maintenance-offer systems.</h2>
+        </div>
+        <div class="wallet-box">
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+          <button id="copyWalletButton" type="button">Copy Wallet</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>HandoffDeck Lab is a lightweight final-delivery surface for global service sellers.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
